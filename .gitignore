@@ -1,0 +1,27 @@
+# Model weights — never commit these
+*.pth
+*.ckpt
+*.safetensors
+*.bin
+*.pt
+*.engine
+*.onnx
+*.h5.download
+checkpoints/
+fused_ckpts/
+ckpts/
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# Local runs
+outputs/
+output/
+exp/
+wandb/
+*.log
+.DS_Store

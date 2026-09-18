@@ -1,0 +1,6 @@
+[submodule "AutoVLA/AutoVLA"]
+	path = AutoVLA/AutoVLA
+	url = https://github.com/ucla-mobility/AutoVLA.git
+[submodule "Orion-Lite/Orion-Lite"]
+	path = Orion-Lite/Orion-Lite
+	url = https://github.com/tue-mps/Orion-Lite.git
