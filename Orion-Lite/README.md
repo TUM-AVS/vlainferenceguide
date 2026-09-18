@@ -147,7 +147,7 @@ planning supervision — but that path is for training, not inference.
 
 Closed-loop inference uses `team_code/orion_b2d_agent.py`, which is inherited from ORION
 with the LLM branch removed. The per-tick `results` dict is therefore the **same contract
-documented in `Orion/USAGE.md` §5** — 6 camera images, `lidar2img`/`lidar2cam`, the
+documented in [`Orion/README.md`](../Orion/) §5** — 6 camera images, `lidar2img`/`lidar2cam`, the
 18-element `can_bus` vector with its sign flips, `command`/`ego_fut_cmd`, ego poses, and
 the mmdet3d shape bookkeeping.
 

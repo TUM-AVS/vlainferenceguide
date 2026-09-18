@@ -13,7 +13,7 @@ Every model gets a directory containing its guide and the upstream inference cod
 
 ```
 <Model>/
-├── guide.md        # how to run it
+├── README.md       # how to run it (shown on the folder page)
 └── <code>/         # upstream inference repository
 ```
 
@@ -21,15 +21,15 @@ Every model gets a directory containing its guide and the upstream inference cod
 
 | Model | Venue | Input | Code |
 | --- | --- | --- | --- |
-| [Alpamayo-1.5-10B](Alpamayo-1.5-10B/guide.md) | NVIDIA | real images (PhysicalAI-AV, 4-cam) | vendored |
-| [AutoVLA](AutoVLA/guide.md) | NeurIPS 2025 | real images (nuPlan/NAVSIM, nuScenes) | submodule |
-| [CoWorld-VLA](CoWorld-VLA/guide.md) | arXiv 2026 | real images (NAVSIM, 1 cam) | vendored |
-| [MindDrive](MindDrive/guide.md) | ECCV 2026 | CARLA (Bench2Drive, 6-cam) | vendored |
-| [OpenDriveVLA-0.5B](OpenDriveVLA-0.5B/guide.md) | AAAI 2026 | real images (nuScenes, via UniAD) | vendored |
-| [ORION](Orion/guide.md) | ICCV 2025 | CARLA (Bench2Drive, 6-cam) | vendored |
-| [Orion-Lite](Orion-Lite/guide.md) | CVPRW 2026 | CARLA (Bench2Drive, 6-cam) | submodule |
-| [ReCogDrive](RecogDrive/guide.md) | ICLR 2026 | real images (NAVSIM, 1 cam) | vendored |
-| [SimLingo](simlingo/guide.md) | CVPR 2025 | CARLA (Bench2Drive, vision-only) | vendored |
+| [Alpamayo-1.5-10B](Alpamayo-1.5-10B/) | NVIDIA | real images (PhysicalAI-AV, 4-cam) | vendored |
+| [AutoVLA](AutoVLA/) | NeurIPS 2025 | real images (nuPlan/NAVSIM, nuScenes) | submodule |
+| [CoWorld-VLA](CoWorld-VLA/) | arXiv 2026 | real images (NAVSIM, 1 cam) | vendored |
+| [MindDrive](MindDrive/) | ECCV 2026 | CARLA (Bench2Drive, 6-cam) | vendored |
+| [OpenDriveVLA-0.5B](OpenDriveVLA-0.5B/) | AAAI 2026 | real images (nuScenes, via UniAD) | vendored |
+| [ORION](Orion/) | ICCV 2025 | CARLA (Bench2Drive, 6-cam) | vendored |
+| [Orion-Lite](Orion-Lite/) | CVPRW 2026 | CARLA (Bench2Drive, 6-cam) | submodule |
+| [ReCogDrive](RecogDrive/) | ICLR 2026 | real images (NAVSIM, 1 cam) | vendored |
+| [SimLingo](simlingo/) | CVPR 2025 | CARLA (Bench2Drive, vision-only) | vendored |
 
 ## Getting the code
 

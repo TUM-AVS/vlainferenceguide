@@ -171,7 +171,7 @@ Camera rig: the same **6 cameras** as ORION — `CAM_FRONT`, `CAM_FRONT_LEFT`,
 ## 5. Building the inference payload
 
 `team_code/minddrive_b2d_agent.py::run_step()` is a direct descendant of ORION's agent, so
-the per-tick `results` dict is the **same contract documented in `Orion/USAGE.md` §5**:
+the per-tick `results` dict is the **same contract documented in [`Orion/README.md`](../Orion/) §5**:
 
 ```python
 results = {
